@@ -16,6 +16,7 @@ Grandes telas: acima de 1200px
 
     section#login {
         width: 80vw;
+        height:320px;
     }
 
     section#login > div#imagem {
@@ -37,6 +38,7 @@ Grandes telas: acima de 1200px
 
     section#login {
         width: 950px;
+        height:350px;
     }
 
     section#login > div#imagem {
@@ -54,7 +56,8 @@ div#formulario > h1 {
  font-size: 2em;
 }
 div#formulario >p{
-  font-size: 0.8em;
+  font-size: 1em;
+  margin: 20px 0px;
 }
 
  
